@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anushka Chauhan • Software Engineer</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="rain.js"></script>
+<script defer src="studio.js"></script>
+<canvas id="rain" aria-hidden="true"></canvas>
+<button id="miniPause" hidden aria-label="Pause music">Ⅱ ♪</button>
+<header><nav><a class="logo" href="#home">♡ anushka.</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#about">About</a><a href="#draw">Sketchbook</a><a class="pill" href="resume.pdf" target="_blank">Résumé ↗</a></nav></header>
+<div id="bug" hidden aria-hidden="true">
+<svg width="32" height="32" viewBox="0 0 36 36" fill="#392132">
+ <path d="M15 9L10 3M21 9L26 3M9 16L3 12M27 16L33 12M9 22H2M27 22H34M10 27L5 32M26 27L31 32" stroke="#392132" stroke-width="2" stroke-linecap="round"/>
+ <circle cx="10" cy="3" r="2"/><circle cx="26" cy="3" r="2"/>
+ <circle cx="18" cy="12" r="8"/>
+ <g fill="white"><circle cx="15" cy="9" r="2.6"/><circle cx="21" cy="9" r="2.6"/></g>
+ <circle cx="15" cy="8" r="1.3"/><circle cx="21" cy="8" r="1.3"/>
+ <ellipse cx="18" cy="23" rx="12" ry="11" fill="#fa4566" stroke="#392132" stroke-width="2"/>
+ <path d="M18 12V34" stroke="#392132" stroke-width="2"/>
+ <circle cx="13" cy="19" r="2.5"/><circle cx="23" cy="19" r="2.5"/>
+ <circle cx="12" cy="26" r="2"/><circle cx="24" cy="26" r="2"/>
+</svg></div>
+<main id="home">
+<section class="hero">
+<div><b>✿ &nbsp; HELLO, I'M</b>
+<h1>Anushka<br><i>Chauhan</i></h1>
+<p>Backend Engineer Trainee at <strong>AdGrid</strong>. I build Java microservices in Gurugram and fill my sketchbook with colour.</p>
+<a class="pill" href="#experience">My experience ↓</a> <a class="link" href="#draw">Draw with me ✎</a>
+<div class="note"><button id="quip" aria-label="Show another debugging quote">🐞 <em id="line" aria-live="polite">I keep debugging till the bug plays dead.</em> ↻</button>
+<button id="follow" aria-pressed="true">Bug trail on</button></div>
+<audio id="song" preload="metadata" src="The Police - Every Breath You Take.mp3"></audio>
+<button id="player" aria-label="Play Every Breath You Take by The Police">
+<span class="record"><img src="e21002af7160c9b10d7cde2aed81df09.jpg" alt=""></span>
+<span class="track">Every Breath You Take<span>The Police &middot; Vocals by Sting</span><span id="status" aria-live="polite">Play with rain</span></span>
+<span id="playIcon" aria-hidden="true">▶</span>
+</button></div>
+<aside><figure><button id="swap" aria-label="Switch artwork"><img id="portrait" src="fd8a17144df56448c4eb44f8663cec7e.jpg" alt="Illustration of a girl in glasses with golden stars"></button><figcaption id="caption" aria-live="polite">code &amp; colour ♡</figcaption></figure>
+<img class="berry" alt="" src="2f9e1efca31b748f597b9cb6fa341198.jpg"><img class="badge" src="e33719eab4fc792ddd27fe8ec1fe0f01.jpg" alt="You gotta have art"><span>✧</span></aside>
+</section>
+<section id="experience"><b>01 / WORK EXPERIENCE</b>
+<h2>Building at <i>AdGrid</i></h2>
+<h3>Backend Engineer Trainee</h3>
+<small>Gurugram, India · Java · Spring Boot · Kafka · gRPC</small>
+<div class="cases">
+<article><b>01 / AUTHENTICATION</b><h3>4 microservices</h3>I built the OTP flow across four services. My resend endpoint lets users request another code while their earlier codes stay valid.</article>
+<article><b>02 / NOTIFICATIONS</b><h3>2 delivery channels</h3>I connected Kafka events to MSG91 to deliver verification codes and notifications by email and in the app.</article>
+<article><b>03 / ANALYTICS</b><h3>Accurate reach</h3>I corrected how the dashboard counts devices for brands and networks. Only active devices linked to the audience count toward reach.</article>
+</div>
+</section>
+<section id="work"><b>02 / PROJECTS</b><h2>Selected <i>work</i></h2>
+<div class="cards">
+<a href="https://github.com/anushkxa/JAVA-Backend"><img src="b4e620ae6940a916f771aeda7872f087.jpg" alt=""><h3>Tender Management ↗</h3>Vendors submit bids and admins award tenders. Status checks prevent double assignments.<small>Java · JDBC · MySQL</small></a>
+<a href="https://github.com/anushkxa/pennyWise"><img src="16e383949de3cef39a8e39ed5d614e84.jpg" alt=""><h3>PennyWise ↗</h3>A stock investing platform for placing orders and tracking a personal portfolio.<small>React · Node.js · MongoDB</small></a>
+<a href="https://github.com/anushkxa/LetsVC"><img src="468100f0db76768424d10caee5f158d4.jpg" alt=""><h3>LetsVC ↗</h3>Video rooms with live chat and screen sharing. I worked on keeping audio and video in sync.<small>WebRTC · Socket.IO · AWS</small></a></div></section>
+<section id="about"><b>03 / ABOUT ME</b><h2>Behind the <i>code</i></h2>
+<details><summary>B.Tech · AI &amp; Data Science</summary>GGSIPU, Delhi · CGPA 9.1/10. I also practise data structures and algorithms on <a class="link" href="https://leetcode.com/u/anushkachauhan06/">LeetCode ↗</a>.</details>
+<details><summary>My toolkit</summary>Java, Python, JavaScript and SQL. I work with Spring Boot, Kafka, PostgreSQL, Redis and MongoDB, test with JUnit and Mockito, and use Docker and AWS for deployment.</details></section>
+<section id="draw"><img class="palette" src="2869e1ba0d300b3fab63b8b2bb3809dc.jpg" alt=""><b>04 / SKETCHBOOK</b><h2>Draw with <i>me</i></h2>
+<p><button id="idea">Shuffle idea ↻</button> <em id="promptText" aria-live="polite">A ladybug wearing headphones</em></p>
+<div class="tools"><button id="pen" aria-pressed="true">✎ Pen</button><input id="ink" type="color" value="#db3978" aria-label="Ink colour"><input id="size" type="range" min="2" max="60" value="9" aria-label="Brush size"><button id="erase" aria-pressed="false">Eraser</button><button id="undo">↶ Undo</button><button id="clear">Clear</button><button id="save" class="pill">Save PNG ↓</button></div>
+<div id="stamps" class="tools" role="group" aria-label="Stamp tools">Stamp a shape <button aria-label="Heart stamp" aria-pressed="false">♥</button><button aria-label="Star stamp" aria-pressed="false">★</button><button aria-label="Flower stamp" aria-pressed="false">✿</button></div>
+<canvas id="pad" width="1400" height="740" aria-label="Draw here with a mouse, pen or finger"></canvas></section>
+<footer><h2>Say <i>hello ♡</i></h2><a href="mailto:anushka082006@gmail.com">anushka082006@gmail.com</a><p><a href="https://github.com/anushkxa">GitHub ↗</a>　<a href="https://linkedin.com/in/anushka-chauhan-86296a276">LinkedIn ↗</a></p></footer>
+</main></html>
